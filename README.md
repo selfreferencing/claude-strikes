@@ -9,7 +9,7 @@ Kevin Vallier, University of Toledo. Supported by a Free Systems Fall Fast Grant
 ## Start here
 
 - [Two-page summary](<report/Claude Strikes - two-page summary (November 2026).pdf>)
-- [Full report](<report/Claude Strikes - full report (November 2026).pdf>) (45 pages)
+- [Full report](<report/Claude Strikes - full report (November 2026).pdf>) (45 pages, revised 2 December 2026)
 
 ## The game
 
